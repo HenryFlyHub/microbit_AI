@@ -1,0 +1,7 @@
+{
+  "name": "micro:bit Temp Monitor",
+  "description": "Real-time temperature monitoring for BBC micro:bit via Web Bluetooth UART.",
+  "requestFramePermissions": [
+    "bluetooth"
+  ]
+}
